@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25108484.svg)](https://doi.org/10.5281/zenodo.25108484)
 
-Material suplementar do manuscrito **"Carbon and water footprints of AI-driven data center growth on a hydro-dominated grid: accounting conventions, cooling and siting in Brazil to 2036"**, de Mauricio Garcia Bimbu (IME/USP) e Cláudio da Cunha Machado (IEE/USP).
+Material suplementar do manuscrito **"Carbon and water footprints of AI-driven data center growth on a hydro-dominated grid: accounting conventions, cooling and siting in Brazil to 2036"**, de Mauricio Garcia Bimbu (UNIFESP) e Cláudio da Cunha Machado (IEE/USP).
 
 ## Conteúdo
 
@@ -40,4 +40,4 @@ Código: MIT (ver `LICENSE`). Dados e textos: CC BY 4.0.
 
 ## English summary
 
-Supplementary data and code for the manuscript *Carbon and water footprints of AI-driven data center growth on a hydro-dominated grid: accounting conventions, cooling and siting in Brazil to 2036* (M. Garcia Bimbu, IME/USP; C. da Cunha Machado, IEE/USP), submitted to *Energy and AI*. `modelo_agua_carbono.py` reproduces every number in the paper (`resultados_agua_carbono.json`) with a fixed seed; `evaporacao_sin_2001_2019.csv` holds the net evaporation of the reservoirs of the National Interconnected System (ANA), rebuilt by `extrair_evaporacao_sin.py`. File and variable names are in Portuguese.
+Supplementary data and code for the manuscript *Carbon and water footprints of AI-driven data center growth on a hydro-dominated grid: accounting conventions, cooling and siting in Brazil to 2036* (M. Garcia Bimbu, UNIFESP; C. da Cunha Machado, IEE/USP), submitted to *Energy and AI*. `modelo_agua_carbono.py` reproduces every number in the paper (`resultados_agua_carbono.json`) with a fixed seed; `evaporacao_sin_2001_2019.csv` holds the net evaporation of the reservoirs of the National Interconnected System (ANA), rebuilt by `extrair_evaporacao_sin.py`. File and variable names are in Portuguese.
