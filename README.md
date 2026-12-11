@@ -1,5 +1,7 @@
 # Pegadas de carbono e de água dos data centers no Brasil (2036)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25108484.svg)](https://doi.org/10.5281/zenodo.25108484)
+
 Material suplementar do manuscrito **"Carbon and water footprints of AI-driven data center growth on a hydro-dominated grid: accounting conventions, cooling and siting in Brazil to 2036"**, de Mauricio Garcia Bimbu (UNIFESP) e Cláudio da Cunha Machado (IEE/USP).
 
 ## Conteúdo
@@ -30,7 +32,7 @@ Semente fixa (20261210); N = 200.000 amostras base, 2,4 milhões de avaliações
 
 ## Como citar
 
-Ver `CITATION.cff`. O DOI do Zenodo será indicado aqui após o primeiro release.
+Garcia Bimbu, M.; da Cunha Machado, C. (2026). *Data and code: carbon and water footprints of AI-driven data centers on Brazil's hydro-dominated grid to 2036*, v1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25108484
 
 ## Licença
 
