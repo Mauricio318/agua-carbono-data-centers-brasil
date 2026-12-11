@@ -2,7 +2,6 @@
 
 Material suplementar do manuscrito **"Carbon and water footprints of AI-driven data center growth on a hydro-dominated grid: accounting conventions, cooling and siting in Brazil to 2036"**, de Mauricio Garcia Bimbu (UNIFESP) e Cláudio da Cunha Machado (IEE/USP).
 
-
 ## Conteúdo
 
 | Arquivo | Descrição |
