@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Se usar estes dados ou o código, por favor cite assim."
+title: "Data and code: carbon and water footprints of AI-driven data centers on Brazil's hydro-dominated grid to 2036"
+authors:
+  - family-names: "Garcia Bimbu"
+    given-names: "Mauricio"
+    affiliation: "Universidade Federal de São Paulo (UNIFESP)"
+    orcid: "https://orcid.org/0009-0003-8798-4283"
+  - family-names: "da Cunha Machado"
+    given-names: "Cláudio"
+    affiliation: "Universidade de São Paulo, Instituto de Energia e Ambiente (IEE)"
+    orcid: "https://orcid.org/0009-0005-7129-3810"
+repository-code: "https://github.com/Mauricio318/agua-carbono-data-centers-brasil"
+version: "1.0.0"
+date-released: 2026-12-11
+license: MIT
+keywords:
+  - data centers
+  - pegada hídrica
+  - pegada de carbono
+  - hidreletricidade
+  - Brasil
